@@ -15,6 +15,7 @@ pub mod _2243_calculate_digit_sum_of_a_string;
 pub mod _22_generate_parentheses;
 pub mod _2333_minimum_sum_of_squared_difference;
 pub mod _2409_count_days_spent_together;
+pub mod _2567_minimum_score_by_changing_two_elements;
 pub mod _2747_count_zero_request_servers;
 pub mod _2778_sum_of_squares_of_special_elements;
 pub mod _2897_apply_operations_on_array_to_maximize_sum_of_squares;
