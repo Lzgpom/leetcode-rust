@@ -11,6 +11,7 @@ pub mod _1614_maximum_nesting_depth_of_the_parentheses;
 pub mod _1882_process_tasks_using_servers;
 pub mod _1_two_sum;
 pub mod _2089_find_target_indices_after_sorting_array;
+pub mod _2124_check_if_all_as_appears_before_all_bs;
 pub mod _2243_calculate_digit_sum_of_a_string;
 pub mod _22_generate_parentheses;
 pub mod _2333_minimum_sum_of_squared_difference;
