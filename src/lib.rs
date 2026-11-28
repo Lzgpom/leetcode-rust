@@ -23,6 +23,7 @@ pub mod _2897_apply_operations_on_array_to_maximize_sum_of_squares;
 pub mod _2913_subarrays_distinct_element_sum_of_squares_i;
 pub mod _295_find_median_from_data_stream;
 pub mod _301_remove_invalid_parentheses;
+pub mod _3041_maximize_consecutive_elements_in_an_array_after_modification;
 pub mod _3105_longest_strictly_increasing_or_strictly_decreasing_subarray;
 pub mod _3364_minimum_positive_sum_subarray;
 pub mod _3505_minimum_operations_to_make_elements_within_k_subarrays_equal;
