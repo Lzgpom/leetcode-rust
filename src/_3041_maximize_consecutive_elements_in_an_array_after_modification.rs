@@ -1,32 +1,22 @@
 //! Solution for https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification
 //! 3041. Maximize Consecutive Elements in an Array After Modification
 
-use std::collections::HashMap;
-
 impl Solution {
     pub fn max_selected_elements(mut nums: Vec<i32>) -> i32 {
         nums.sort_unstable();
 
-        let mut result = 0;
-        let mut dp: HashMap<i32, i32> = HashMap::new();
+        let mut result = 1;
+        let mut state = (1, 1);
 
-        for num in nums {
-            let unchanged = dp
-                .get(&num)
-                .copied()
-                .unwrap_or(0)
-                .max(dp.get(&(num - 1)).copied().unwrap_or(0) + 1);
-
-            let increased = dp
-                .get(&(num + 1))
-                .copied()
-                .unwrap_or(0)
-                .max(dp.get(&(num)).copied().unwrap_or(0) + 1);
-
-            dp.insert(num, unchanged);
-            dp.insert(num + 1, increased);
-
-            result = result.max(unchanged).max(increased);
+        for &[prev, curr] in nums.array_windows() {
+            let (unchanged, increased) = state;
+            state = match curr - prev {
+                0 => (unchanged, unchanged + 1),
+                1 => (unchanged + 1, increased + 1),
+                2 => (increased + 1, 1),
+                _ => (1, 1),
+            };
+            result = result.max(state.0).max(state.1);
         }
 
         return result;
