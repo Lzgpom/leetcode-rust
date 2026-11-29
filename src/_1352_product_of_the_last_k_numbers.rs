@@ -57,7 +57,6 @@ mod tests {
         products.add(2);
         products.add(5);
         products.add(4);
-        println!("{:?}", products);
         assert_eq!(20, products.get_product(2));
         assert_eq!(40, products.get_product(3));
         assert_eq!(0, products.get_product(4));
