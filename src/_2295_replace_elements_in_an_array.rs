@@ -3,45 +3,23 @@
 
 use std::collections::HashMap;
 
-#[derive(Debug)]
-struct Mutation {
-    num: i32,
-    order: usize,
-}
-
-impl Mutation {
-    fn new(num: i32, order: usize) -> Self {
-        Self { num, order }
-    }
-}
-
 impl Solution {
     pub fn array_change(nums: Vec<i32>, operations: Vec<Vec<i32>>) -> Vec<i32> {
-        let mutations: HashMap<i32, Mutation> = operations
-            .into_iter()
-            .enumerate()
-            .map(|(i, operation)| (operation[0], Mutation::new(operation[1], i)))
-            .collect();
+        let mut nums = nums;
+        let mut indexes: HashMap<i32, usize> =
+            nums.iter().enumerate().map(|(i, &num)| (num, i)).collect();
 
-        return nums
-            .iter()
-            .map(|num| Self::apply_mutations(&mutations, num))
-            .collect();
-    }
-
-    fn apply_mutations(mutations: &HashMap<i32, Mutation>, num: &i32) -> i32 {
-        let mut mutation_order = 0usize;
-        let mut result = num;
-        while let Some(next) = mutations.get(result) {
-            if next.order < mutation_order {
-                break;
+        for operation in operations {
+            match indexes.remove(&operation[0]) {
+                Some(index) => {
+                    nums[index] = operation[1];
+                    indexes.insert(operation[1], index);
+                }
+                None => (),
             }
-
-            result = &next.num;
-            mutation_order = next.order;
         }
 
-        return *result;
+        return nums;
     }
 }
 
