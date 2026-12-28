@@ -52,6 +52,7 @@ pub mod _3886_sum_of_sortable_integers;
 pub mod _3894_traffic_signal_color;
 pub mod _3942_minimum_operations_to_sort_a_permutation;
 pub mod _3963_create_grid_with_exactly_one_path;
+pub mod _3964_minimum_lights_to_illuminate_a_road;
 pub mod _3970_shortest_path_with_at_most_k_consecutive_identical_characters;
 pub mod _453_minimum_moves_to_equal_array_elements;
 pub mod _462_minimum_moves_to_equal_array_elements_ii;
