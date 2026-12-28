@@ -40,16 +40,3 @@ impl Cashier {
         }
     }
 }
-
-/**
- * Your Cashier object will be instantiated and called as such:
- * let obj = Cashier::new(n, discount, products, prices);
- * let ret_1: f64 = obj.get_bill(product, amount);
- */
-
-// << ---------------- Code below here is only for local use ---------------- >>
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-}
