@@ -49,6 +49,7 @@ pub mod _3863_minimum_operations_to_sort_a_string;
 pub mod _3882_minimum_xor_path_in_a_grid;
 pub mod _3884_first_matching_character_from_both_ends;
 pub mod _3886_sum_of_sortable_integers;
+pub mod _3894_traffic_signal_color;
 pub mod _3942_minimum_operations_to_sort_a_permutation;
 pub mod _3963_create_grid_with_exactly_one_path;
 pub mod _3970_shortest_path_with_at_most_k_consecutive_identical_characters;
